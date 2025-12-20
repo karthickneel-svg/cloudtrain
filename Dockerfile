@@ -1,5 +1,5 @@
 FROM hshar/webapp
-ADD ./devopsIQ /var/www/html/devopsIQ
+ADD ./civilEG /var/www/html/civilEG
 EXPOSE 80
 EXPOSE 81
 EXPOSE 82
